@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Admin · Roles &amp; Permissions — THF CMS (Prototype)</title><link rel="stylesheet" href="proto.css"></head>
+<body>
+<div class="proto-bar"><b>THF Website Prototype</b><span class="tag">20 · ADMIN</span> Roles &amp; Permissions — RBAC matrix, 2FA, audit trail (RFP 2.2 / 3.3 / 3.5) <a href="index.html">All screens</a><a href="21-admin-analytics.html">Next →</a></div>
+
+<div class="admin">
+  <aside class="a-side">
+    <div class="brand"><img src="https://thehansfoundation.org/wp-content/uploads/2020/02/THF-Logo_27.png" alt=""><b>THF Website<small>Content Management</small></b></div>
+    <nav>
+      <a href="14-admin-dashboard.html">◧ Dashboard</a>
+      <div class="grp">Content</div>
+      <a href="15-admin-content.html">▤ Pages</a>
+      <a href="16-admin-editor.html">✎ Stories &amp; Blog</a>
+      <a href="17-admin-impact.html">▦ Impact Numbers</a>
+      <a href="18-admin-media.html">▣ Media Library</a>
+      <div class="grp">Engagement</div>
+      <a href="19-admin-donations.html">₹ Donations</a>
+      <a href="#">☰ Forms &amp; Inquiries</a>
+      <a href="#">◫ Careers</a>
+      <div class="grp">System</div>
+      <a href="21-admin-analytics.html">◔ Analytics</a>
+      <a class="on" href="20-admin-roles.html">◉ Roles &amp; Permissions</a>
+    </nav>
+  </aside>
+  <div class="a-main">
+    <div class="a-top"><h1>Roles &amp; Permissions</h1><input class="search" placeholder="Search users…"><div class="user"><span class="avatar">AG</span> Ankita G · Administrator</div></div>
+    <div class="a-body">
+      <div class="panel">
+        <div class="p-head"><h2>Permission matrix</h2><div class="right"><span class="chip">Framework-native RBAC — no plugins</span><a class="btn btn-teal btn-sm" href="#">+ New Role</a></div></div>
+        <table class="data">
+          <tr><th>Capability</th><th>Blog Author</th><th>Programme Editor</th><th>HR Editor</th><th>Media Manager</th><th>Approver</th><th>Finance</th><th>Admin</th></tr>
+          <tr><td><b>Pages</b> — edit</td><td>—</td><td>Own programme</td><td>Careers only</td><td>—</td><td>All</td><td>—</td><td>All</td></tr>
+          <tr><td><b>Stories/Blog</b> — write</td><td>✓ draft</td><td>✓ draft</td><td>—</td><td>—</td><td>✓</td><td>—</td><td>✓</td></tr>
+          <tr><td><b>Publish</b> (any content)</td><td>—</td><td>—</td><td>—</td><td>—</td><td><b>✓</b></td><td>—</td><td>✓</td></tr>
+          <tr><td><b>Impact Numbers</b></td><td>—</td><td>Own indicators</td><td>—</td><td>—</td><td>Approve</td><td>—</td><td>✓</td></tr>
+          <tr><td><b>Media Library</b></td><td>Upload</td><td>Upload</td><td>Upload</td><td><b>Manage</b></td><td>✓</td><td>—</td><td>✓</td></tr>
+          <tr><td><b>Donations data</b> (PII)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><b>✓</b></td><td>✓</td></tr>
+          <tr><td><b>Form submissions</b></td><td>—</td><td>Own programme</td><td>Careers</td><td>—</td><td>—</td><td>✓</td><td>✓</td></tr>
+          <tr><td><b>Users &amp; roles</b></td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td><b>✓</b></td></tr>
+        </table>
+      </div>
+
+      <div class="grid g2">
+        <div class="panel"><div class="p-head"><h2>Users (14)</h2><div class="right"><a class="btn btn-teal btn-sm" href="#">+ Invite User</a></div></div>
+          <table class="data">
+            <tr><th>User</th><th>Role(s)</th><th>2FA</th><th>Last active</th></tr>
+            <tr><td><b>Ankita G</b></td><td><span class="chip">Administrator</span></td><td><span class="badge b-ok">On</span></td><td>Now</td></tr>
+            <tr><td><b>Meera S</b></td><td><span class="chip">Programme Editor — Health</span></td><td><span class="badge b-ok">On</span></td><td>10:12</td></tr>
+            <tr><td><b>Rohit K</b></td><td><span class="chip">Blog Author</span></td><td><span class="badge b-ok">On</span></td><td>09:58</td></tr>
+            <tr><td><b>Kavita R</b></td><td><span class="chip">HR Editor</span></td><td><span class="badge b-ok">On</span></td><td>09:30</td></tr>
+            <tr><td><b>Priya N</b></td><td><span class="chip">Media Manager</span></td><td><span class="badge b-warn">Setup pending</span></td><td>Yesterday</td></tr>
+            <tr><td><b>Finance Team</b></td><td><span class="chip">Finance</span></td><td><span class="badge b-ok">On</span></td><td>08:44</td></tr>
+          </table>
+        </div>
+        <div>
+          <div class="panel"><div class="p-head"><h2>Security policies</h2></div><div class="p-body" style="font-size:13.5px">
+            <p style="margin-bottom:8px"><span class="toggle"></span> &nbsp;<b>Two-factor authentication</b> — required for Approver, Finance, Admin</p>
+            <p style="margin-bottom:8px"><span class="toggle"></span> &nbsp;<b>Strong password policy</b> — 12+ chars, breach-list checked</p>
+            <p style="margin-bottom:8px"><span class="toggle"></span> &nbsp;<b>Login rate limiting + lockout</b> — brute-force protection</p>
+            <p style="margin-bottom:8px"><span class="toggle"></span> &nbsp;<b>Session expiry</b> — 8h idle timeout</p>
+            <p style="margin-bottom:8px"><span class="toggle off"></span> &nbsp;<b>IP-restrict admin login</b> — optional, per THF election</p>
+            <p class="hint" style="margin-top:10px">All framework-native (Frappe v15) — no security plugins to license, update or patch separately.</p>
+          </div></div>
+          <div class="panel"><div class="p-head"><h2>Permission audit trail</h2></div><div class="p-body" style="font-size:13px">
+            <p style="margin-bottom:8px"><span class="chip">Yesterday</span> Role <i>Media Manager</i> granted to <b>Priya N</b> — by Ankita G</p>
+            <p style="margin-bottom:8px"><span class="chip">21 Jul</span> 2FA reset for <b>Rohit K</b> — by Ankita G (helpdesk ref #112)</p>
+            <p><span class="chip">14 Jul</span> Role <i>Programme Editor — Education</i> created — by Admin</p>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

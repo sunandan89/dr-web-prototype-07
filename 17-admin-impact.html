@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Admin · Impact Numbers — THF CMS (Prototype)</title><link rel="stylesheet" href="proto.css"></head>
+<body>
+<div class="proto-bar"><b>THF Website Prototype</b><span class="tag">17 · ADMIN</span> Impact Numbers — structured, workflow-approved, audit-logged <a href="index.html">All screens</a><a href="18-admin-media.html">Next →</a></div>
+<div class="proto-note">On the live site these are free-text edits in a page builder (currently stuck at "Data as of 20 Jan 2025") — here they're structured data fields: one update propagates site-wide, with approval &amp; audit trail</div>
+
+<div class="admin">
+  <aside class="a-side">
+    <div class="brand"><img src="https://thehansfoundation.org/wp-content/uploads/2020/02/THF-Logo_27.png" alt=""><b>THF Website<small>Content Management</small></b></div>
+    <nav>
+      <a href="14-admin-dashboard.html">◧ Dashboard</a>
+      <div class="grp">Content</div>
+      <a href="15-admin-content.html">▤ Pages</a>
+      <a href="16-admin-editor.html">✎ Stories &amp; Blog</a>
+      <a class="on" href="17-admin-impact.html">▦ Impact Numbers</a>
+      <a href="18-admin-media.html">▣ Media Library</a>
+      <div class="grp">Engagement</div>
+      <a href="19-admin-donations.html">₹ Donations</a>
+      <a href="#">☰ Forms &amp; Inquiries</a>
+      <a href="#">◫ Careers</a>
+      <div class="grp">System</div>
+      <a href="21-admin-analytics.html">◔ Analytics</a>
+      <a href="20-admin-roles.html">◉ Roles &amp; Permissions</a>
+    </nav>
+  </aside>
+  <div class="a-main">
+    <div class="a-top"><h1>Impact Numbers</h1><input class="search" placeholder="Filter indicators…"><div class="user"><span class="avatar">MS</span> Meera S · Programme Editor</div></div>
+    <div class="a-body">
+      <div class="panel">
+        <div class="p-head"><h2>Organisation-wide indicators</h2><div class="right"><span class="chip">Shown on: Homepage · Programme pages · Partner page</span></div></div>
+        <table class="data">
+          <tr><th>Indicator</th><th>Current value</th><th>As of</th><th>Status</th><th>Last change</th><th></th></tr>
+          <tr><td><b>People Benefitted</b> <span class="hint">(direct + indirect)</span></td><td><b>3.5 Cr+</b> <span class="badge b-warn">→ 3.52 Cr pending</span></td><td>29 Jul 2026</td><td><span class="badge b-warn">In Review</span></td><td>Meera S · today</td><td><a href="#">Review</a></td></tr>
+          <tr><td><b>States Covered</b></td><td><b>28</b></td><td>29 Jul 2026</td><td><span class="badge b-ok">Published</span></td><td>Meera S · 12 Jul</td><td><a href="#">Edit</a></td></tr>
+          <tr><td><b>Districts Covered</b></td><td><b>539</b></td><td>29 Jul 2026</td><td><span class="badge b-ok">Published</span></td><td>Meera S · 12 Jul</td><td><a href="#">Edit</a></td></tr>
+          <tr><td><b>Villages Reached</b></td><td><b>55,000+</b></td><td>29 Jul 2026</td><td><span class="badge b-ok">Published</span></td><td>Meera S · today <a href="#">(v: 54,800)</a></td><td><a href="#">Edit</a></td></tr>
+          <tr><td><b>Cities Reached</b></td><td><b>120+</b></td><td>29 Jul 2026</td><td><span class="badge b-ok">Published</span></td><td>Admin · 02 Jul</td><td><a href="#">Edit</a></td></tr>
+        </table>
+      </div>
+
+      <div class="grid g2">
+        <div class="panel"><div class="p-head"><h2>Edit indicator — People Benefitted</h2></div><div class="p-body">
+          <div class="grid g2" style="gap:12px">
+            <div class="field"><label>Display value <span class="req">*</span></label><input value="3.52 Cr+"></div>
+            <div class="field"><label>As-of date <span class="req">*</span></label><input value="29 Jul 2026"></div>
+          </div>
+          <div class="field"><label>Source / evidence note <span class="req">*</span></label><input value="Consolidated programme MIS, Q1 FY26-27 — approved by M&E lead"></div>
+          <div class="field"><label>Footnote shown on site</label><input value="*Direct and indirect beneficiaries"></div>
+          <button class="btn btn-teal">Submit for Approval</button>
+          <p class="hint" style="margin-top:8px">Programme Editors submit; only Approvers publish. The as-of date renders automatically wherever the number appears — stale "Data as of…" labels become impossible.</p>
+        </div></div>
+        <div class="panel"><div class="p-head"><h2>Programme-level indicators</h2></div><div class="p-body">
+          <div class="bar-row"><div class="lbl">MMU consultations (Cr)</div><div class="bar"><i style="width:80%"></i></div><div class="v">2.8</div></div>
+          <div class="bar-row"><div class="lbl">Dialysis sessions (L/yr)</div><div class="bar"><i style="width:62%"></i></div><div class="v">6.2</div></div>
+          <div class="bar-row"><div class="lbl">Paediatric surgeries</div><div class="bar"><i style="width:55%"></i></div><div class="v">10k+</div></div>
+          <div class="bar-row"><div class="lbl">Schools with wellness centres</div><div class="bar"><i style="width:40%"></i></div><div class="v">200</div></div>
+          <div class="bar-row"><div class="lbl">Handloom artisans</div><div class="bar"><i style="width:30%"></i></div><div class="v">1,200</div></div>
+          <p class="hint" style="margin-top:10px">Each indicator is owned by a programme team role — Health editors can't edit Education numbers (field-level permissions)</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Admin · Dashboard — THF CMS (Prototype)</title><link rel="stylesheet" href="proto.css"></head>
+<body>
+<div class="proto-bar"><b>THF Website Prototype</b><span class="tag">14 · ADMIN</span> CMS Dashboard — role-scoped home for THF's team <a href="index.html">All screens</a><a href="15-admin-content.html">Next →</a></div>
+
+<div class="admin">
+  <aside class="a-side">
+    <div class="brand"><img src="https://thehansfoundation.org/wp-content/uploads/2020/02/THF-Logo_27.png" alt=""><b>THF Website<small>Content Management</small></b></div>
+    <nav>
+      <a class="on" href="14-admin-dashboard.html">◧ Dashboard</a>
+      <div class="grp">Content</div>
+      <a href="15-admin-content.html">▤ Pages</a>
+      <a href="16-admin-editor.html">✎ Stories &amp; Blog</a>
+      <a href="17-admin-impact.html">▦ Impact Numbers</a>
+      <a href="18-admin-media.html">▣ Media Library</a>
+      <div class="grp">Engagement</div>
+      <a href="19-admin-donations.html">₹ Donations</a>
+      <a href="#">☰ Forms &amp; Inquiries</a>
+      <a href="#">◫ Careers</a>
+      <div class="grp">System</div>
+      <a href="21-admin-analytics.html">◔ Analytics</a>
+      <a href="20-admin-roles.html">◉ Roles &amp; Permissions</a>
+    </nav>
+  </aside>
+  <div class="a-main">
+    <div class="a-top"><h1>Dashboard</h1><input class="search" placeholder="Search content, donations, users…  (Ctrl+K)"><div class="user"><span class="avatar">AG</span> Ankita G · Administrator</div></div>
+    <div class="a-body">
+      <div class="kpis">
+        <div class="kpi"><div class="lbl">Donations — this month</div><div class="val">₹8.6L</div><div class="sub"><span class="up">▲ 23%</span> vs June · 412 donors</div></div>
+        <div class="kpi"><div class="lbl">Pending approvals</div><div class="val">4</div><div class="sub">2 stories · 1 impact update · 1 page</div></div>
+        <div class="kpi"><div class="lbl">Inquiries this week</div><div class="val">31</div><div class="sub">9 CSR · 14 general · 8 media</div></div>
+        <div class="kpi"><div class="lbl">Uptime — July</div><div class="val">99.98%</div><div class="sub"><span class="up">●</span> All systems normal · backup ✓ 03:00</div></div>
+      </div>
+
+      <div class="grid g2">
+        <div class="panel"><div class="p-head"><h2>Awaiting your approval</h2><div class="right"><span class="chip">Workflow: Draft → Review → Publish</span></div></div>
+          <table class="data">
+            <tr><th>Item</th><th>Type</th><th>Submitted by</th><th>Status</th><th></th></tr>
+            <tr><td><b>Hans MMUs cross 1,000 villages</b></td><td>Story</td><td>Rohit (Blog Author)</td><td><span class="badge b-warn">In Review</span></td><td><a class="btn btn-teal btn-sm" href="16-admin-editor.html">Review</a></td></tr>
+            <tr><td><b>Impact: People Benefitted → 3.52 Cr</b></td><td>Impact No.</td><td>Meera (Programme Editor)</td><td><span class="badge b-warn">In Review</span></td><td><a class="btn btn-teal btn-sm" href="17-admin-impact.html">Review</a></td></tr>
+            <tr><td><b>Careers page — Aug campus drive</b></td><td>Page</td><td>Kavita (HR Editor)</td><td><span class="badge b-warn">In Review</span></td><td><a class="btn btn-teal btn-sm" href="15-admin-content.html">Review</a></td></tr>
+            <tr><td><b>Annual Report 2024-25 v1.1 (typo fix)</b></td><td>Document</td><td>Finance Team</td><td><span class="badge b-warn">In Review</span></td><td><a class="btn btn-teal btn-sm" href="15-admin-content.html">Review</a></td></tr>
+          </table>
+        </div>
+        <div class="panel"><div class="p-head"><h2>Recent activity (audit trail)</h2><div class="right"><a href="#" style="font-size:12.5px">Full log →</a></div></div>
+          <div class="p-body" style="font-size:13px">
+            <p style="margin-bottom:9px"><span class="chip">10:41</span> <b>Ankita G</b> published <i>Wellness Centres reach 200 schools</i></p>
+            <p style="margin-bottom:9px"><span class="chip">10:12</span> <b>Meera S</b> edited Impact Number <i>Villages Reached</i> (54,800 → 55,000)</p>
+            <p style="margin-bottom:9px"><span class="chip">09:56</span> <b>System</b> nightly backup verified · restore-tested 02 Jul</p>
+            <p style="margin-bottom:9px"><span class="chip">09:30</span> <b>Kavita R</b> added job posting <i>M&amp;E Officer — Gurugram</i></p>
+            <p style="margin-bottom:9px"><span class="chip">Yesterday</span> <b>Rohit K</b> uploaded 14 photos to <i>Media / Health / MMU</i></p>
+            <p><span class="chip">Yesterday</span> <b>Admin</b> role <i>Media Manager</i> granted to Priya N (by Ankita G)</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid g2">
+        <div class="panel"><div class="p-head"><h2>Donations — last 14 days</h2></div><div class="p-body">
+          <svg viewBox="0 0 480 140" style="width:100%">
+            <polyline fill="none" stroke="#38a4b4" stroke-width="3" points="0,110 34,100 68,105 102,84 136,90 170,70 204,78 238,60 272,66 306,48 340,58 374,40 408,46 442,26 476,32"/>
+            <polyline fill="rgba(56,164,180,.12)" stroke="none" points="0,110 34,100 68,105 102,84 136,90 170,70 204,78 238,60 272,66 306,48 340,58 374,40 408,46 442,26 476,32 476,140 0,140"/>
+          </svg>
+          <p class="hint">Razorpay-reconciled daily · spike 26 Jul = Little Hearts campaign email</p>
+        </div></div>
+        <div class="panel"><div class="p-head"><h2>Quick actions</h2></div><div class="p-body" style="display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-teal btn-sm" href="16-admin-editor.html">+ New Story</a>
+          <a class="btn btn-teal btn-sm" href="15-admin-content.html">+ New Page</a>
+          <a class="btn btn-teal btn-sm" href="17-admin-impact.html">Update Impact Numbers</a>
+          <a class="btn btn-teal btn-sm" href="18-admin-media.html">Upload Media</a>
+          <a class="btn btn-ghost btn-sm" href="21-admin-analytics.html">View Analytics</a>
+          <p class="hint" style="width:100%;margin-top:6px">Buttons appear per user role — a Blog Author sees only story actions (role-based access, RFP 3.3)</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

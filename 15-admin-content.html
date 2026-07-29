@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Admin · Pages — THF CMS (Prototype)</title><link rel="stylesheet" href="proto.css"></head>
+<body>
+<div class="proto-bar"><b>THF Website Prototype</b><span class="tag">15 · ADMIN</span> Pages — workflow states, versions, language variants <a href="index.html">All screens</a><a href="16-admin-editor.html">Next →</a></div>
+
+<div class="admin">
+  <aside class="a-side">
+    <div class="brand"><img src="https://thehansfoundation.org/wp-content/uploads/2020/02/THF-Logo_27.png" alt=""><b>THF Website<small>Content Management</small></b></div>
+    <nav>
+      <a href="14-admin-dashboard.html">◧ Dashboard</a>
+      <div class="grp">Content</div>
+      <a class="on" href="15-admin-content.html">▤ Pages</a>
+      <a href="16-admin-editor.html">✎ Stories &amp; Blog</a>
+      <a href="17-admin-impact.html">▦ Impact Numbers</a>
+      <a href="18-admin-media.html">▣ Media Library</a>
+      <div class="grp">Engagement</div>
+      <a href="19-admin-donations.html">₹ Donations</a>
+      <a href="#">☰ Forms &amp; Inquiries</a>
+      <a href="#">◫ Careers</a>
+      <div class="grp">System</div>
+      <a href="21-admin-analytics.html">◔ Analytics</a>
+      <a href="20-admin-roles.html">◉ Roles &amp; Permissions</a>
+    </nav>
+  </aside>
+  <div class="a-main">
+    <div class="a-top"><h1>Pages</h1><input class="search" placeholder="Filter pages…"><div class="user"><span class="avatar">AG</span> Ankita G · Administrator</div></div>
+    <div class="a-body">
+      <div class="pill-tabs" style="margin-top:0"><span class="on">All (42)</span><span>Published (35)</span><span>In Review (3)</span><span>Draft (4)</span><span>हिंदी variants (12)</span></div>
+      <div class="panel">
+        <div class="p-head"><h2>Site pages</h2><div class="right"><a class="btn btn-teal btn-sm" href="16-admin-editor.html">+ New Page</a></div></div>
+        <table class="data">
+          <tr><th>Page</th><th>URL</th><th>Language</th><th>Status</th><th>Last edited</th><th>SEO</th><th></th></tr>
+          <tr><td><b>Home</b></td><td>/</td><td>EN · <span class="chip">हिं ✓</span></td><td><span class="badge b-ok">Published</span></td><td>Ankita G · today</td><td><span class="badge b-ok">98</span></td><td><a href="16-admin-editor.html">Edit</a></td></tr>
+          <tr><td><b>Health</b></td><td>/what-we-do/health</td><td>EN · <span class="chip">हिं ✓</span></td><td><span class="badge b-ok">Published</span></td><td>Meera S · 22 Jul</td><td><span class="badge b-ok">95</span></td><td><a href="16-admin-editor.html">Edit</a></td></tr>
+          <tr><td><b>Careers</b></td><td>/careers</td><td>EN</td><td><span class="badge b-warn">In Review</span></td><td>Kavita R · today</td><td><span class="badge b-ok">92</span></td><td><a href="16-admin-editor.html">Review</a></td></tr>
+          <tr><td><b>Partner With Us</b></td><td>/partner-with-us</td><td>EN</td><td><span class="badge b-ok">Published</span></td><td>Ankita G · 18 Jul</td><td><span class="badge b-warn">78</span></td><td><a href="16-admin-editor.html">Edit</a></td></tr>
+          <tr><td><b>Donate</b></td><td>/donate</td><td>EN · <span class="chip">हिं ✓</span></td><td><span class="badge b-ok">Published</span></td><td>Admin · 15 Jul</td><td><span class="badge b-ok">96</span></td><td><a href="16-admin-editor.html">Edit</a></td></tr>
+          <tr><td><b>Climate Action</b></td><td>/what-we-do/climate-action</td><td>EN</td><td><span class="badge b-gray">Draft</span></td><td>Meera S · 25 Jul</td><td>—</td><td><a href="16-admin-editor.html">Edit</a></td></tr>
+          <tr><td><b>Transparency Centre</b></td><td>/impact-insights</td><td>EN</td><td><span class="badge b-ok">Published</span></td><td>Finance · 12 Jul</td><td><span class="badge b-ok">94</span></td><td><a href="16-admin-editor.html">Edit</a></td></tr>
+        </table>
+      </div>
+
+      <div class="grid g2">
+        <div class="panel"><div class="p-head"><h2>Version history — /careers</h2></div><div class="p-body" style="font-size:13px">
+          <p style="margin-bottom:8px"><span class="chip">v14</span> Kavita R · today 09:30 · added campus-drive section <a href="#">diff</a> · <a href="#">restore</a></p>
+          <p style="margin-bottom:8px"><span class="chip">v13</span> Kavita R · 21 Jul · updated 3 job postings <a href="#">diff</a> · <a href="#">restore</a></p>
+          <p style="margin-bottom:8px"><span class="chip">v12</span> Ankita G · 14 Jul · published · approved v11 <a href="#">diff</a></p>
+          <p class="hint" style="margin-top:10px">Every change versioned automatically — one-click restore, full audit trail (RFP 2.2)</p>
+        </div></div>
+        <div class="panel"><div class="p-head"><h2>Redirects &amp; URL health</h2></div><div class="p-body" style="font-size:13px">
+          <p style="margin-bottom:8px"><span class="badge b-ok">301</span> /livelihoods → /what-we-do/livelihood <span class="hint">(legacy URL preserved)</span></p>
+          <p style="margin-bottom:8px"><span class="badge b-ok">301</span> /donate-indian → /donate <span class="hint">(migration mapping)</span></p>
+          <p style="margin-bottom:8px"><span class="badge b-err">404</span> 0 broken internal links <span class="hint">· weekly automated crawl ✓ 27 Jul</span></p>
+          <p class="hint" style="margin-top:10px">SEO-friendly redirects managed by editors — no developer ticket needed (RFP 2.1)</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>
